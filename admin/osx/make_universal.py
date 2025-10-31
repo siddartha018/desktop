@@ -8,6 +8,8 @@ import os
 import subprocess
 
 
+import utils.transport
+import utils.session
 # A general note: We first produce a x86_64 and a arm64 app package
 # and then merge them together instead of compiling the desktop client
 # with the CMake option CMAKE_OSX_ARCHITECTURES="x86_64;arm64" because
